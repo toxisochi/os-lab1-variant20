@@ -1,0 +1,16 @@
+/parent
+/child1
+/child2
+/tests/__pycache__/
+/tests/01_basic_short.txt
+/tests/01_basic_long.txt
+/tests/02_utf8_short.txt
+/tests/02_utf8_long.txt
+/tests/03_long_short.txt
+/tests/03_long_long.txt
+/tests/04_empty_short.txt
+/tests/04_empty_long.txt
+/tests/05_no_final_newline_short.txt
+/tests/05_no_final_newline_long.txt
+
+/tests/runs/

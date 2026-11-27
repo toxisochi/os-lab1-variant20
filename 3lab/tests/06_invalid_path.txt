@@ -1,0 +1,3 @@
+tests/no_such_directory/out.txt
+tests/06_other.txt
+Hello

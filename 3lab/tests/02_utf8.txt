@@ -1,0 +1,8 @@
+tests/02_utf8_short.txt
+tests/02_utf8_long.txt
+🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂
+🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂🙂
+Привет мир
+Привет мир!
+a b c
+  hello  

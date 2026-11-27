@@ -1,0 +1,4 @@
+*.cpp text eol=lf
+*.py text eol=lf
+*.md text eol=lf
+tests/*.txt text eol=lf whitespace=-blank-at-eol

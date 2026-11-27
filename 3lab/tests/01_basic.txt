@@ -1,0 +1,8 @@
+tests/01_basic_short.txt
+tests/01_basic_long.txt
+Hello
+1234567890
+12345678901
+
+Привет
+абвгдежзийк

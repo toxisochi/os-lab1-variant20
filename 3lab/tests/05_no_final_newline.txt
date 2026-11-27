@@ -1,0 +1,5 @@
+tests/05_no_final_newline_short.txt
+tests/05_no_final_newline_long.txt
+first
+second long line
+last

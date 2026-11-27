@@ -1,0 +1,2 @@
+tests/04_empty_short.txt
+tests/04_empty_long.txt

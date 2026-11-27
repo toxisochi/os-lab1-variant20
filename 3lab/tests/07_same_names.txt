@@ -1,0 +1,3 @@
+tests/07_same.txt
+tests/07_same.txt
+Hello
