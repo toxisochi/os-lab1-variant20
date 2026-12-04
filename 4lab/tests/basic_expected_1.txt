@@ -1,0 +1,5 @@
+Primes: 4
+Converted: 1010
+Primes: 0
+Converted: 0
+Converted: -1010

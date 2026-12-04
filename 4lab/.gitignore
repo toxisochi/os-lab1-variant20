@@ -1,0 +1,8 @@
+/program1
+/program1_alt
+/program2
+/*.so
+/*.o
+/*.exe
+/tests/runs/
+/tests/__pycache__/
