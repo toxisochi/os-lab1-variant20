@@ -41,3 +41,5 @@ program1 использует первую библиотеку, program1_alt �
 ./program2 < tests/basic.txt
 python3 tests/check.py
 ```
+
+[Отчёт](Отчёт.pdf)
